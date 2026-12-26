@@ -1,84 +1,85 @@
-version: "v0.4"
-
+version: v0.4
 project:
-  name: "Written on the Wall II Conjecture 28 Disproof in Lean 4"
-  description: >-
-    Unconditional Lean 4.36.0 formalization of the disproof of Written on the
-    Wall II Conjecture 28 (WrittenOnTheWallII.GraphConjecture28.conjecture28):
-    exhibits an 8-vertex connected graph partitioned into two K4 cliques
-    {0, 2, 4, 6} and {1, 3, 5, 7} with cross edges from {0, 1, 2, 3} to {6, 7},
-    having A = {4, 5} at distance >= 3, M = {6, 7} at distance >= 2 (so
-    dA + dM^(1/4) > 4), and b(G) <= 4. Matches
-    FormalConjectures/WrittenOnTheWallII/GraphConjecture28.lean in
-    google-deepmind/formal-conjectures.
-  authors: ["洪浩淼 (Hong Haomiao)"]
-  license: "Apache-2.0"
-  responsible_maintainers: ["洪浩淼 (Hong Haomiao)"]
-
+  name: Written on the Wall II Conjecture 28 Disproof in Lean 4
+  description: 'Unconditional Lean 4.36.0 formalization of the disproof of Written on the Wall II Conjecture
+    28 (WrittenOnTheWallII.GraphConjecture28.conjecture28): exhibits an 8-vertex connected graph partitioned
+    into two K4 cliques {0, 2, 4, 6} and {1, 3, 5, 7} with cross edges from {0, 1, 2, 3} to {6, 7}, having
+    A = {4, 5} at distance >= 3, M = {6, 7} at distance >= 2 (so dA + dM^(1/4) > 4), and b(G) <= 4. Matches
+    FormalConjectures/WrittenOnTheWallII/GraphConjecture28.lean in google-deepmind/formal-conjectures.'
+  authors:
+  - 洪浩淼 (Hong Haomiao)
+  license: Apache-2.0
+  responsible_maintainers:
+  - 洪浩淼 (Hong Haomiao)
 classification:
-  arxiv: ["math.CO"]
-  msc2020: ["05C35", "05C12"]
-
+  arxiv:
+  - math.CO
+  msc2020:
+  - 05C35
+  - 05C12
 sources:
-  - title: "Written on the Wall II (Conjectures of Graffiti.pc), Conjecture 28"
-    authors: ["Ermelinda DeLaViña"]
-    location: "https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html"
-    type: "website"
-    relationship: formalizes
-    author_endorsement: not-contacted
-    note: "Conjecture 28 of the Written on the Wall II register of Graffiti.pc conjectures, closed by counterexample."
-  - title: "google-deepmind/formal-conjectures (FormalConjectures/WrittenOnTheWallII/GraphConjecture28.lean)"
-    location: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/WrittenOnTheWallII/GraphConjecture28.lean"
-    type: "repository"
-    relationship: adapts
-    note: "Reference Formal Conjectures statement; Challenge.lean mirrors WrittenOnTheWallII.GraphConjecture28.conjecture28 and SimpleGraph.b verbatim."
-
+- title: Written on the Wall II (Conjectures of Graffiti.pc), Conjecture 28
+  authors:
+  - Ermelinda DeLaViña
+  location: https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html
+  type: other
+  relationship: background
+  author_endorsement: not-contacted
+  note: Conjecture 28 of the Written on the Wall II register of Graffiti.pc conjectures, closed by counterexample.
+- title: google-deepmind/formal-conjectures (FormalConjectures/WrittenOnTheWallII/GraphConjecture28.lean)
+  location: https://github.com/google-deepmind/formal-conjectures/blob/685248b9d6c7d694d8f07fa39723ebd7d4c32768/FormalConjectures/WrittenOnTheWallII/GraphConjecture28.lean
+  type: other
+  relationship: adapts
+  note: The upstream docstring includes the mathematical argument or counterexample for the statement
+    formalized here.
 related_formalizations:
-  - id: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/WrittenOnTheWallII/GraphConjecture28.lean"
-    relationship: adapts
-    note: "Source of the Lean statement and its terminology. The proof is external to Formal Conjectures."
-
+- id: https://github.com/google-deepmind/formal-conjectures/blob/685248b9d6c7d694d8f07fa39723ebd7d4c32768/FormalConjectures/WrittenOnTheWallII/GraphConjecture28.lean
+  relationship: adapts
+  note: Source of the Lean statement and notation for WrittenOnTheWallII.GraphConjecture28.conjecture28.
 status:
-  scope: >-
-    Unconditionally proves WrittenOnTheWallII.GraphConjecture28.conjecture28 by
-    constructing an 8-vertex connected graph on Fin 8 partitioned into two K4
-    cliques {0, 2, 4, 6} and {1, 3, 5, 7} plus cross edges between {0, 1, 2, 3}
-    and {6, 7}. Proves A = {4, 5} (minDegree = 3, dist(4, 5) >= 3), M = {6, 7}
-    (maxDegree = 5, dist(6, 7) >= 2), hence dA + dM^(1/4) > 4, while any
-    2-colorable induced subgraph contains at most 2 vertices from each K4, so
-    b(G) <= 4.
+  scope: Unconditionally proves WrittenOnTheWallII.GraphConjecture28.conjecture28 by constructing an 8-vertex
+    connected graph on Fin 8 partitioned into two K4 cliques {0, 2, 4, 6} and {1, 3, 5, 7} plus cross
+    edges between {0, 1, 2, 3} and {6, 7}. Proves A = {4, 5} (minDegree = 3, dist(4, 5) >= 3), M = {6,
+    7} (maxDegree = 5, dist(6, 7) >= 2), hence dA + dM^(1/4) > 4, while any 2-colorable induced subgraph
+    contains at most 2 vertices from each K4, so b(G) <= 4.
   sorry_count: 0
   sorry_in_definitions: 0
-  axioms: ["propext", "Classical.choice", "Quot.sound"]
-
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
 automation:
   methods:
-    - method: agent
-      models: ["Gemini Neon"]
-      framework: "Agent workflow for Lean 4 proof generation, debugging and verification"
-      tool_setup: "Lean 4.36.0 build, pp.all statement identity check, and axiom audit."
-      cost:
-        wall_time: "not tracked"
-        spend_usd: "not tracked"
-        hardware: "GCP Linux CPU (16 vCPU, 62 GiB RAM)"
-      prompting_notes: "Formalize WrittenOnTheWallII.GraphConjecture28.conjecture28 in Lean 4.36.0."
-  spend_usd: "not tracked"
-  notes: "Hong Haomiao (洪浩淼, @dumbjack) directed the project, organized the agent workflow, provided computing resources and maintains the repository. Gemini Neon generated and debugged the Lean proofs. Agents compared the statements with Formal Conjectures and ran the Lean checks. No independent human mathematical review is claimed."
-
+  - method: agent
+    models:
+    - Gemini Neon
+    framework: Agent workflow for Lean 4 proof generation, debugging and verification
+    tool_setup: Lean 4.36.0 build, pp.all statement identity check, and axiom audit.
+    cost:
+      wall_time: not tracked
+      spend_usd: not tracked
+      hardware: GCP Linux CPU (16 vCPU, 62 GiB RAM)
+    prompting_notes: Formalize WrittenOnTheWallII.GraphConjecture28.conjecture28 in Lean 4.36.0.
+  spend_usd: not tracked
+  notes: Hong Haomiao (洪浩淼, @dumbjack) directed the project, organized the agent workflow, provided computing
+    resources and maintains the repository. Gemini Neon generated and debugged the Lean proofs. Agents
+    compared the statements with Formal Conjectures and ran the Lean checks. No independent human mathematical
+    review is claimed.
 fidelity:
-  divergences: "None; Challenge.lean mirrors WrittenOnTheWallII.GraphConjecture28.conjecture28, SimpleGraph.largestInducedBipartiteSubgraphSize, and SimpleGraph.b verbatim from FormalConjectures/WrittenOnTheWallII/GraphConjecture28.lean and FormalConjecturesForMathlib."
-
+  divergences: None; Challenge.lean mirrors WrittenOnTheWallII.GraphConjecture28.conjecture28, SimpleGraph.largestInducedBipartiteSubgraphSize,
+    and SimpleGraph.b verbatim from FormalConjectures/WrittenOnTheWallII/GraphConjecture28.lean and FormalConjecturesForMathlib.
 review:
-  status: "Machine-checked; no independent human mathematical review claimed"
+  status: Machine-checked; no independent human mathematical review claimed
   reviewers: []
-  notes: "Built cleanly on Lean 4.36.0 with module headers on all Lean source files, zero sorry and zero warnings in Solution, pp.all exact type identity with Challenge, and only the three standard Lean axioms."
-
+  notes: Built cleanly on Lean 4.36.0 with module headers on all Lean source files, zero sorry and zero
+    warnings in Solution, pp.all exact type identity with Challenge, and only the three standard Lean
+    axioms.
 alignment:
   namespace: WrittenOnTheWallII.GraphConjecture28
   statements:
-    - source: "Formal Conjectures WrittenOnTheWallII.GraphConjecture28.conjecture28"
-      lean: "WrittenOnTheWallII.GraphConjecture28.conjecture28"
-      module: "Solution"
-      status: "complete"
-
-acknowledgements: "Ermelinda DeLaViña (Written on the Wall II), Formal Conjectures authors, Lean and Mathlib contributors."
+  - source: Formal Conjectures WrittenOnTheWallII.GraphConjecture28.conjecture28
+    lean: WrittenOnTheWallII.GraphConjecture28.conjecture28
+    module: Solution
+    status: complete
+acknowledgements: Ermelinda DeLaViña (Written on the Wall II), Formal Conjectures authors, Lean and Mathlib
+  contributors.
